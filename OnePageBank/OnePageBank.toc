@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: OnePageBank
+## Notes: Shows the whole bank on one page instead of several. Tick box on the bank window turns it on and off. /onepagebank
+## Author: shrimptec
+## Version: 0.1.0
+## X-Website: https://github.com/shrimptec/OnePageBank
+## SavedVariables: OnePageBankDB
+## IconTexture: Interface\Icons\INV_Misc_Bag_08
+
+OnePageBank.lua
